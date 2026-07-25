@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background:linear-gradient(135deg, rgb(7, 106, 57),rgb(99, 5, 109));
+    background:linear-gradient(135deg, rgb(43, 43, 42),rgb(51, 26, 65));
     background-attachment: fixed;
     min-height: 100vh;
     display: flex;
@@ -22,12 +22,11 @@ body {
 }
 
 .form-wrapper {
-    background: rgb(10, 139, 94);
+    background: rgb(55, 108, 131);
     padding: 40px;
     border-radius: 30px;
     border: 2px solid #e0e0e0;
     box-shadow: 10px 10px 60px rgba(251, 251, 251, 0.2);
-    
 }
 
 h1 {
@@ -39,10 +38,10 @@ h1 {
 }
 
 .subtitle {
-    color: #1757cc;
+    color: #cfcece;
     text-align: center;
     margin-bottom: 30px;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: bold;
 }
 
@@ -53,8 +52,8 @@ h1 {
 label {
     display: block;
     margin-bottom: 8px;
-    color: #333;
-    font-weight: 500;
+    color: #2b2727;
+    font-weight: bold;
     font-size: 14px;
 }
 
@@ -62,7 +61,7 @@ input {
     width: 100%;
     padding: 12px 15px;
     border: 2px solid #e0e0e0;
-    border-radius: 5px;
+    border-radius: 10px;
     font-size: 14px;
     transition: all 0.3s ease;
     outline: none;
@@ -73,7 +72,7 @@ input:focus {
 }
 
 input.error {
-    border-color: #e74c3c;
+    border-color: #8e1313;
     background-color: #ffebee;
 }
 
@@ -84,28 +83,31 @@ input.success {
 
 .error-message {
     display: block;
-    color: #e74c3c;
+    color: #780606;
     font-size: 12px;
     margin-top: 5px;
     min-height: 18px;
 }
 
 .submit-btn {
-    width: 100%;
-    padding: 14px;
-    background: linear-gradient(135deg, #144b21 0%, #2c5dc6 100%);
+    width: 40%;
+    padding: 13px;
+    margin-left: 115px;
+    background: linear-gradient(135deg, #166d2c 0%, #13451a 100%);
     color: rgb(213, 212, 212);
     border: 2px solid #0e0e0f;
     border-radius: 70px;
     font-size: 20px;
     font-weight: 600;
+
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .submit-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 5px 20px rgba(73, 105, 248, 0.4);
+   
 }
 
 .submit-btn:active {
